@@ -28,3 +28,6 @@
         - Поред фајлова pipeline.ipynb (Који се добија опцијом Download as -> IPython на Databricks-у) и README.MD
         - Потребно је доставити и све генерисане фајлове од стране функције run_pipeline
             - Они представљају резултате Вашег рада
+
+## Stubičasti dijagram sa prosečnom dnevnom prodajom u zavisnosti od rezultata
+![Average daily sales after results](data//processed/sales_after_results.png)

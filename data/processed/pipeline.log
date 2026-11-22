@@ -1,0 +1,9 @@
+2026-11-22 13:54:13 | Extracted 1852 orders, 108 products, 20 teams and 120 matches
+2026-11-22 13:54:13 | Cleaned products, number of clean 105 products, number of removed products 3
+2026-11-22 13:54:13 | Split: 1800 valid, 52 rejected
+2026-11-22 13:54:13 | Created results of played games 238
+2026-11-22 13:54:13 | Created windows for sales 238
+2026-11-22 13:54:13 | Prepared files for writting in processed dir: clean_orders.parquet, rejected_orders.csv, products.csv, league_table.csv, revenue_by_team.csv, revenue_by_category.csv, sales_after_results.csv and top_3_customers_list.csv Total files: 8
+2026-11-22 13:54:13 | Created Average daily sales after results bar chart in processed dir
+2026-11-22 13:54:13 | Files prepared for writting stored in processed dir, total: 8
+2026-11-22 13:54:13 | Loaded files: {'total_rows': 1852, 'duplicates': 12, 'valid_rows': 1800, 'rejected_rows': 52, 'total_revenue': 10045400.0, 'files_written': 9}
